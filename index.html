@@ -1,280 +1,156 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Deema Nazli | Data Analyst</title>
-    <meta name="description" content="Deema Nazli's data analytics portfolio, featuring projects in SQL, Python, and Excel.">
-
+    <title>Dima Al-Nazli | Data Analyst</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
+    <div class="background-effects">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
 
-    <header class="header">
-        <nav class="navbar">
-            <a href="#home" class="logo">DN<span>.</span></a>
+    <header>
+        <a href="#home" class="logo">D<span>.</span></a>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact" class="contact-link">Let's Connect ↗</a></li>
-            </ul>
+        <nav>
+            <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+            <a href="#about" data-en="About" data-ar="من أنا">About</a>
+            <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+            <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+            <a href="#experience" data-en="Experience" data-ar="الخبرة">Experience</a>
+            <a href="#certifications" data-en="Certifications" data-ar="الشهادات">Certifications</a>
+            <a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
         </nav>
+
+        <button class="language-btn" id="languageToggle">AR</button>
     </header>
 
-    <main>
-
-        <!-- HERO SECTION -->
-        <section id="home" class="hero section-container">
-
-            <div class="hero-content">
-                <p class="eyebrow">
-                    <span class="status-dot"></span>
-                    DATA ANALYST PORTFOLIO
-                </p>
-
-                <h1>
-                    Hello, I'm <span class="highlight">Deema Nazli.</span>
-                    <br>
-                    I turn data into
-                    <span class="serif">meaningful insights.</span>
-                </h1>
-
-                <p class="hero-description">
-                    Data Analyst passionate about exploring data,
-                    discovering patterns, and transforming information
-                    into clear and meaningful insights.
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="#projects" class="button primary-button">
-                        Explore My Work ↗
-                    </a>
-
-                    <a href="#about" class="button secondary-button">
-                        More About Me
-                    </a>
-                </div>
-
-                <div class="hero-social">
-                    <a href="https://github.com/Deemanazli99" target="_blank" rel="noopener noreferrer">
-                        GitHub ↗
-                    </a>
-                </div>
-            </div>
-
-            <div class="hero-decoration">
-                <div class="decoration-circle circle-one"></div>
-                <div class="decoration-circle circle-two"></div>
-                <div class="decoration-card">
-                    <span class="decoration-number">01</span>
-                    <span>Curiosity</span>
-                    <span class="decoration-divider"></span>
-                    <span class="decoration-number">02</span>
-                    <span>Analysis</span>
-                    <span class="decoration-divider"></span>
-                    <span class="decoration-number">03</span>
-                    <span>Insights</span>
-                </div>
-                <span class="decoration-caption">DATA · DISCOVERY · IMPACT</span>
-            </div>
-
-        </section>
-
-        <!-- ABOUT SECTION -->
-        <section id="about" class="section-container section-block">
-
-            <p class="eyebrow">01 / ABOUT ME</p>
-
-            <div class="section-heading">
-                <h2>A little about <span class="highlight">me.</span></h2>
-                <p>
-                    I enjoy turning complex information into something
-                    understandable, useful, and meaningful.
-                </p>
-            </div>
-
-            <div class="about-content">
-                <p>
-                    I'm Deema, a Data Analyst interested in using data
-                    to understand problems and uncover valuable insights.
-                    Through practical projects, I've been developing my
-                    skills in SQL, Python, and Excel.
-                </p>
-
-                <p>
-                    My work involves exploring datasets, cleaning and
-                    organizing information, analyzing trends, and
-                    communicating findings through clear visualizations.
-                    I'm continuously learning and expanding my analytical
-                    toolkit.
-                </p>
-            </div>
-
-        </section>
-
-        <!-- SKILLS SECTION -->
-        <section id="skills" class="section-container section-block">
-
-            <p class="eyebrow">02 / MY TOOLKIT</p>
-            <div class="section-heading">
-                <h2>Skills & <span class="highlight">Tools.</span></h2>
-                <p>The tools I use to explore, analyze, and present data.</p>
-            </div>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <span class="skill-number">01</span>
-                    <h3>SQL</h3>
-                    <p>Querying, filtering, aggregating, and analyzing data.</p>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-number">02</span>
-                    <h3>Python</h3>
-                    <p>Data analysis and exploratory data analysis.</p>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-number">03</span>
-                    <h3>Excel</h3>
-                    <p>Data organization, formulas, Pivot Tables, and charts.</p>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-number">04</span>
-                    <h3>Data Visualization</h3>
-                    <p>Presenting patterns and findings through charts.</p>
-                </div>
-
-            </div>
-
-            <div class="tool-list">
-                <span>SQLite</span>
-                <span>Pandas</span>
-                <span>Matplotlib</span>
-                <span>Seaborn</span>
-            </div>
-
-        </section>
-
-        <!-- PROJECTS SECTION -->
-        <section id="projects" class="section-container section-block">
-
-            <p class="eyebrow">03 / SELECTED WORK</p>
-
-            <div class="section-heading projects-heading">
-                <h2>Featured <span class="highlight">Projects.</span></h2>
-                <p>A selection of my data analysis projects.</p>
-            </div>
-
-            <div class="projects-grid">
-
-                <article class="project-card">
-                    <div class="project-visual netflix-visual">
-                        <span>PROJECT 01</span>
-                        <div class="visual-title">NETFLIX</div>
-                        <p>CONTENT ANALYSIS</p>
-                    </div>
-
-                    <div class="project-info">
-                        <p class="project-category">PYTHON · DATA ANALYSIS</p>
-                        <h3>Netflix Content Analysis</h3>
-                        <p>
-                            Explored Netflix's content catalog to identify
-                            patterns in content distribution, genres,
-                            countries, and additions over time.
-                        </p>
-                        <div class="project-footer">
-                            <span>Python · Pandas · Matplotlib</span>
-                            <a href="https://github.com/Deemanazli99/netflix-content-analysis" target="_blank" rel="noopener noreferrer">View Project ↗</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-visual mental-visual">
-                        <span>PROJECT 02</span>
-                        <div class="visual-title">STUDENT</div>
-                        <p>MENTAL HEALTH ANALYSIS</p>
-                    </div>
-
-                    <div class="project-info">
-                        <p class="project-category">SQL · DATA ANALYSIS</p>
-                        <h3>Analyzing Students' Mental Health</h3>
-                        <p>
-                            Investigated depression, social connectedness,
-                            and acculturative stress among international
-                            university students.
-                        </p>
-                        <div class="project-footer">
-                            <span>SQL · SQLite · Python</span>
-                            <a href="https://github.com/Deemanazli99/analyzing-students-mental-health" target="_blank" rel="noopener noreferrer">View Project ↗</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-visual motorcycle-visual">
-                        <span>PROJECT 03</span>
-                        <div class="visual-title">REVENUE</div>
-                        <p>MOTORCYCLE PARTS</p>
-                    </div>
-
-                    <div class="project-info">
-                        <p class="project-category">SQL · EXCEL · BUSINESS ANALYSIS</p>
-                        <h3>Motorcycle Parts Wholesale Revenue</h3>
-                        <p>
-                            Analyzed wholesale net revenue across product
-                            lines, months, and warehouses to identify
-                            business performance patterns.
-                        </p>
-                        <div class="project-footer">
-                            <span>SQL · Excel</span>
-                            <a href="https://github.com/Deemanazli99/analyzing-motorcycle-parts-sales" target="_blank" rel="noopener noreferrer">View Project ↗</a>
-                        </div>
-                    </div>
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- CONTACT SECTION -->
-        <section id="contact" class="section-container contact-section">
-
-            <p class="eyebrow">04 / GET IN TOUCH</p>
-
-            <h2>Let's connect and <span class="serif">create something meaningful.</span></h2>
-
-            <p>
-                Interested in my work? Feel free to explore my projects
-                or connect with me.
+    <main id="home" class="hero">
+        <section class="hero-content">
+            <p class="greeting" data-en="HELLO, I'M" data-ar="مرحباً، أنا">
+                HELLO, I'M
             </p>
 
-            <a class="button primary-button"
-               href="https://github.com/Deemanazli99"
-               target="_blank" rel="noopener noreferrer">
-                Visit My GitHub ↗
-            </a>
+            <h1>Dima<br><span>Al-Nazli</span></h1>
 
+            <h2 data-en="Data Analyst" data-ar="محللة بيانات">
+                Data Analyst
+            </h2>
+
+            <p class="description"
+               data-en="I turn data into meaningful insights through analysis, visualization, and storytelling. Explore my projects and discover how I approach data-driven problem solving."
+               data-ar="أحوّل البيانات إلى رؤى ذات معنى من خلال التحليل والتصور البصري وسرد القصص. اكتشف مشاريعي وطريقتي في حل المشكلات بالاعتماد على البيانات.">
+                I turn data into meaningful insights through analysis,
+                visualization, and storytelling. Explore my projects and
+                discover how I approach data-driven problem solving.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="assets/Dima-Al-Nazli-CV.pdf" class="btn btn-primary"
+                   data-en="Download CV" data-ar="تحميل السيرة الذاتية">
+                    Download CV
+                </a>
+
+                <a href="#contact" class="btn btn-secondary"
+                   data-en="Contact Me" data-ar="تواصل معي">
+                    Contact Me
+                </a>
+
+                <a href="#projects" class="btn btn-outline"
+                   data-en="View Projects" data-ar="عرض المشاريع">
+                    View Projects
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/Deemanazli99" target="_blank" aria-label="GitHub">GH</a>
+                <a href="#" target="_blank" aria-label="LinkedIn">in</a>
+                <a href="#" target="_blank" aria-label="Kaggle">K</a>
+            </div>
         </section>
 
+        <section class="hero-visual">
+            <div class="visual-glow"></div>
+
+            <div class="chart-card">
+                <div class="chart-heading">
+                    <span data-en="DATA OVERVIEW" data-ar="نظرة عامة على البيانات">
+                        DATA OVERVIEW
+                    </span>
+                    <span class="chart-dots">•••</span>
+                </div>
+
+                <div class="chart-number">
+                    <strong>85.6%</strong>
+                    <span data-en="Insights & Analytics" data-ar="التحليل والرؤى">
+                        Insights & Analytics
+                    </span>
+                </div>
+
+                <div class="chart">
+                    <div class="chart-line"></div>
+                    <div class="chart-bars">
+                        <span style="height: 35%"></span>
+                        <span style="height: 55%"></span>
+                        <span style="height: 43%"></span>
+                        <span style="height: 75%"></span>
+                        <span style="height: 60%"></span>
+                        <span style="height: 90%"></span>
+                        <span style="height: 70%"></span>
+                    </div>
+                </div>
+
+                <div class="chart-footer">
+                    <span>Jan</span>
+                    <span>Feb</span>
+                    <span>Mar</span>
+                    <span>Apr</span>
+                    <span>May</span>
+                    <span>Jun</span>
+                    <span>Jul</span>
+                </div>
+            </div>
+
+            <div class="floating-card card-top">
+                <span class="mini-icon">↗</span>
+                <div>
+                    <strong>+24.8%</strong>
+                    <small>Growth</small>
+                </div>
+            </div>
+
+            <div class="floating-card card-bottom">
+                <span class="mini-icon">◉</span>
+                <div>
+                    <strong>Analytics</strong>
+                    <small>Data insights</small>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer class="footer">
-        <p>© 2026 Deema Nazli. All rights reserved.</p>
-        <a href="#home">Back to top ↑</a>
-    </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
+
+         
+                
+        
+            
+                
+
+              
+
+                  
+
+
+ 

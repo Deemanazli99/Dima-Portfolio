@@ -4,12 +4,112 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Analyst Portfolio</title>
+    <title>Data Analyst Portfolio | Your Name</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Data Analyst Portfolio</h1>
-    <p>Welcome to my portfolio website.</p>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Portfolio<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+            <h1>Turning Data Into <span>Meaningful Insights.</span></h1>
+            <p class="intro">
+                I'm an aspiring Data Analyst passionate about exploring data,
+                uncovering patterns, and transforming information into
+                meaningful insights.
+            </p>
+
+            <a href="#projects" class="btn">Explore My Projects</a>
+        </section>
+
+        <section id="about" class="section">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>About Me</h2>
+            <p>
+                I'm developing my skills in data analysis through practical
+                projects involving SQL, Python, and Excel. I enjoy working
+                with data to discover patterns and communicate findings.
+            </p>
+        </section>
+
+        <section id="projects" class="section">
+            <p class="eyebrow">MY WORK</p>
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <h3>Netflix Content Analysis</h3>
+                    <p>
+                        Explored Netflix's content catalog to identify
+                        patterns in content distribution, genres, and
+                        additions over time.
+                    </p>
+                    <p class="tools">Python · Pandas · Matplotlib</p>
+                    <a href="https://github.com/Deemanazli99/netflix-content-analysis" target="_blank" rel="noopener noreferrer">View Project →</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Students' Mental Health</h3>
+                    <p>
+                        Analyzed the relationships between depression,
+                        social connectedness, and acculturative stress
+                        among international students.
+                    </p>
+                    <p class="tools">SQL · SQLite · Python</p>
+                    <a href="https://github.com/Deemanazli99/analyzing-students-mental-health" target="_blank" rel="noopener noreferrer">View Project →</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Motorcycle Parts Revenue</h3>
+                    <p>
+                        Analyzed wholesale net revenue across product
+                        lines, months, and warehouses.
+                    </p>
+                    <p class="tools">SQL · Excel · Data Analysis</p>
+                    <a href="https://github.com/Deemanazli99/analyzing-motorcycle-parts-sales" target="_blank" rel="noopener noreferrer">View Project →</a>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <p class="eyebrow">WHAT I WORK WITH</p>
+            <h2>Skills & Tools</h2>
+            <div class="skills-list">
+                <span>SQL</span>
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Excel</span>
+                <span>Matplotlib</span>
+                <span>Seaborn</span>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>Contact</h2>
+            <p>Feel free to explore my projects and connect with me.</p>
+            <a href="https://github.com/Deemanazli99" target="_blank" rel="noopener noreferrer">GitHub Profile →</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Data Analyst Portfolio</p>
+    </footer>
 
 </body>
 </html>

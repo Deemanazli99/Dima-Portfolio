@@ -1,9 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Dima Al-Nazli, data analyst: SQL, Python and Excel projects.">
     <title>Dima Al-Nazli | Data Analyst</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,14 +19,13 @@
     </div>
 
     <header>
-        <a href="#home" class="logo">D<span>.</span></a>
+        <a href="#home" class="logo">DN<span>.</span></a>
 
         <nav>
             <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
             <a href="#about" data-en="About" data-ar="من أنا">About</a>
             <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
             <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
-            <a href="#experience" data-en="Experience" data-ar="الخبرة">Experience</a>
             <a href="#certifications" data-en="Certifications" data-ar="الشهادات">Certifications</a>
             <a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
         </nav>
@@ -36,121 +35,163 @@
 
     <main id="home" class="hero">
         <section class="hero-content">
-            <p class="greeting" data-en="HELLO, I'M" data-ar="مرحباً، أنا">
-                HELLO, I'M
-            </p>
+            <h1><span data-en="Dima" data-ar="ديما">Dima</span><br><span data-en="Al-Nazli" data-ar="النزلي">Al-Nazli</span></h1>
 
-            <h1>Dima<br><span>Al-Nazli</span></h1>
+            <h2 data-en="Data Analyst" data-ar="محللة بيانات">Data Analyst</h2>
 
-            <h2 data-en="Data Analyst" data-ar="محللة بيانات">
-                Data Analyst
-            </h2>
+            <p class="tagline" data-en="Turning data into insight." data-ar="أحوّل البيانات إلى رؤى.">Turning data into insight.</p>
 
             <p class="description"
-               data-en="I turn data into meaningful insights through analysis, visualization, and storytelling. Explore my projects and discover how I approach data-driven problem solving."
-               data-ar="أحوّل البيانات إلى رؤى ذات معنى من خلال التحليل والتصور البصري وسرد القصص. اكتشف مشاريعي وطريقتي في حل المشكلات بالاعتماد على البيانات.">
-                I turn data into meaningful insights through analysis,
-                visualization, and storytelling. Explore my projects and
-                discover how I approach data-driven problem solving.
+               data-en="I clean, explore and visualize data with SQL, Python and Excel, and explain what it shows in clear, honest terms. Explore my projects to see how I approach data-driven questions."
+               data-ar="أنظف البيانات وأستكشفها وأعرضها بصرياً باستخدام SQL وPython وExcel، وأشرح ما تقوله بوضوح وأمانة. تصفّح مشاريعي لترى كيف أتعامل مع الأسئلة المبنية على البيانات.">
+                I clean, explore and visualize data with SQL, Python and Excel, and explain what it shows in clear, honest terms. Explore my projects to see how I approach data-driven questions.
             </p>
 
             <div class="hero-buttons">
-                <a href="assets/Dima-Al-Nazli-CV.pdf" class="btn btn-primary"
-                   data-en="Download CV" data-ar="تحميل السيرة الذاتية">
-                    Download CV
-                </a>
+                <div class="dropdown" id="cvDropdown">
+                    <button type="button" class="btn btn-primary dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+                        <span data-en="Download CV" data-ar="تحميل السيرة الذاتية">Download CV</span> <span class="caret">▾</span>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="assets/Dima-Al-Nazli-Work-Resume.pdf" download data-en="Work resume" data-ar="السيرة الذاتية للعمل">Work resume</a>
+                        <a href="assets/Dima-Al-Nazli-Academic-CV.pdf" download data-en="Academic CV" data-ar="السيرة الذاتية الأكاديمية">Academic CV</a>
+                    </div>
+                </div>
 
-                <a href="#contact" class="btn btn-secondary"
-                   data-en="Contact Me" data-ar="تواصل معي">
-                    Contact Me
-                </a>
-
-                <a href="#projects" class="btn btn-outline"
-                   data-en="View Projects" data-ar="عرض المشاريع">
-                    View Projects
-                </a>
+                <a href="#contact" class="btn btn-secondary" data-en="Contact Me" data-ar="تواصل معي">Contact Me</a>
+                <a href="#projects" class="btn btn-outline" data-en="View Projects" data-ar="عرض المشاريع">View Projects</a>
             </div>
 
             <div class="social-links">
-                <a href="https://github.com/Deemanazli99" target="_blank" aria-label="GitHub">GH</a>
-                <a href="#" target="_blank" aria-label="LinkedIn">in</a>
-                <a href="#" target="_blank" aria-label="Kaggle">K</a>
+                <a href="https://github.com/Deemanazli99" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+                <a href="https://www.linkedin.com/in/dima-al-nazli-8a5148391/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+                <a href="https://www.kaggle.com/dimanazli" target="_blank" rel="noopener" aria-label="Kaggle"><svg viewBox="0 0 320 512" fill="currentColor" aria-hidden="true"><path d="M304.2 501.5L158.4 320.3 298.2 185c2.6-2.7 1.7-10.5-5.3-10.5h-69.2c-3.5 0-7 1.8-10.5 5.3L80.9 313.5V7.5q0-7.5-7.5-7.5H21.5Q14 0 14 7.5v497q0 7.5 7.5 7.5h51.9q7.5 0 7.5-7.5v-109l30.8-29.3 110.5 140.6c3 3.5 6.5 5.3 10.5 5.3h66.9q5.3 0 6-3z"/></svg></a>
             </div>
         </section>
 
         <section class="hero-visual">
             <div class="visual-glow"></div>
-
-            <div class="chart-card">
-                <div class="chart-heading">
-                    <span data-en="DATA OVERVIEW" data-ar="نظرة عامة على البيانات">
-                        DATA OVERVIEW
-                    </span>
-                    <span class="chart-dots">•••</span>
-                </div>
-
-                <div class="chart-number">
-                    <strong>85.6%</strong>
-                    <span data-en="Insights & Analytics" data-ar="التحليل والرؤى">
-                        Insights & Analytics
-                    </span>
-                </div>
-
-                <div class="chart">
-                    <div class="chart-line"></div>
-                    <div class="chart-bars">
-                        <span style="height: 35%"></span>
-                        <span style="height: 55%"></span>
-                        <span style="height: 43%"></span>
-                        <span style="height: 75%"></span>
-                        <span style="height: 60%"></span>
-                        <span style="height: 90%"></span>
-                        <span style="height: 70%"></span>
-                    </div>
-                </div>
-
-                <div class="chart-footer">
-                    <span>Jan</span>
-                    <span>Feb</span>
-                    <span>Mar</span>
-                    <span>Apr</span>
-                    <span>May</span>
-                    <span>Jun</span>
-                    <span>Jul</span>
-                </div>
-            </div>
-
-            <div class="floating-card card-top">
-                <span class="mini-icon">↗</span>
-                <div>
-                    <strong>+24.8%</strong>
-                    <small>Growth</small>
-                </div>
-            </div>
-
-            <div class="floating-card card-bottom">
-                <span class="mini-icon">◉</span>
-                <div>
-                    <strong>Analytics</strong>
-                    <small>Data insights</small>
-                </div>
+            <div class="photo-frame">
+                <span class="photo-placeholder">DN</span>
+                <img src="assets/profile.jpg" alt="Dima Al-Nazli" onerror="this.remove()">
             </div>
         </section>
     </main>
 
+    <section id="about" class="section">
+        <div class="section-head">
+            <span class="section-num">01</span>
+            <p class="section-label" data-en="ABOUT" data-ar="من أنا">ABOUT</p>
+            <h3 class="section-title" data-en="From mathematics to data analysis." data-ar="من الرياضيات إلى تحليل البيانات.">From mathematics to data analysis.</h3>
+        </div>
+        <div class="about-grid">
+            <div class="about-text">
+                <p data-en="I am a data analyst in the making, based in Gaza, Palestine, with a bachelor&#x27;s degree in Mathematics Teaching from Al-Aqsa University. Mathematics gave me a solid base in logic, statistics and careful work with numbers, and I have turned it toward data analysis." data-ar="أنا محللة بيانات في بداية مسيرتي، أقيم في غزة، فلسطين، وأحمل بكالوريوس في تدريس الرياضيات من جامعة الأقصى. منحتني الرياضيات أساساً متيناً في المنطق والإحصاء والعمل الدقيق مع الأرقام، وقد وجّهته نحو تحليل البيانات.">I am a data analyst in the making, based in Gaza, Palestine, with a bachelor&#x27;s degree in Mathematics Teaching from Al-Aqsa University. Mathematics gave me a solid base in logic, statistics and careful work with numbers, and I have turned it toward data analysis.</p><p data-en="I completed DataCamp&#x27;s Associate Data Analyst in SQL career track and the Data Analysis in Excel course, then applied what I learned in three projects: a sales revenue analysis built with SQL, a survey analysis of students&#x27; mental health, and an exploration of Netflix content trends." data-ar="أنهيت مسار DataCamp لمحلل بيانات مساعد في SQL ودورة تحليل البيانات في Excel، ثم طبّقت ما تعلمته في ثلاثة مشاريع: تحليل إيرادات مبيعات باستخدام SQL، وتحليل استبيان عن الصحة النفسية للطلاب، واستكشاف اتجاهات محتوى نتفليكس.">I completed DataCamp&#x27;s Associate Data Analyst in SQL career track and the Data Analysis in Excel course, then applied what I learned in three projects: a sales revenue analysis built with SQL, a survey analysis of students&#x27; mental health, and an exploration of Netflix content trends.</p><p data-en="My process is simple: start with a clear question, clean the data, explore it with SQL and Python (pandas), visualize the results with Matplotlib and Seaborn, and document the findings together with their limitations." data-ar="أسلوب عملي بسيط: أبدأ بسؤال واضح، وأنظف البيانات، وأستكشفها باستخدام SQL وPython (pandas)، وأعرض النتائج بالرسوم عبر Matplotlib وSeaborn، وأوثّق الاستنتاجات مع حدودها.">My process is simple: start with a clear question, clean the data, explore it with SQL and Python (pandas), visualize the results with Matplotlib and Seaborn, and document the findings together with their limitations.</p><p data-en="I am seeking an entry-level data analyst role where I can keep learning and turn data into clear, useful answers." data-ar="أبحث عن وظيفة محلل بيانات مبتدئ أواصل فيها التعلم وأحوّل البيانات إلى إجابات واضحة ومفيدة.">I am seeking an entry-level data analyst role where I can keep learning and turn data into clear, useful answers.</p>
+            </div>
+            <div class="info-cards">
+                <div class="info-card"><small data-en="Education" data-ar="التعليم">Education</small><strong data-en="Bachelor&#x27;s in Mathematics Teaching" data-ar="بكالوريوس في تدريس الرياضيات">Bachelor&#x27;s in Mathematics Teaching</strong><span>Al-Aqsa University</span></div>
+                <div class="info-card"><small data-en="Based in" data-ar="المكان">Based in</small><strong data-en="Gaza, Palestine" data-ar="غزة، فلسطين">Gaza, Palestine</strong></div>
+                <div class="info-card"><small data-en="Focus" data-ar="التركيز">Focus</small><strong data-en="Data analysis · SQL · Python · Excel" data-ar="تحليل البيانات · SQL · Python · Excel">Data analysis · SQL · Python · Excel</strong></div>
+                <div class="info-card"><small data-en="Languages" data-ar="اللغات">Languages</small><strong data-en="Arabic (native) · English (B2)" data-ar="العربية (لغة أم) · الإنجليزية (B2)">Arabic (native) · English (B2)</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="section-head">
+            <span class="section-num">02</span>
+            <p class="section-label" data-en="SKILLS" data-ar="المهارات">SKILLS</p>
+            <h3 class="section-title" data-en="The tools I work with." data-ar="الأدوات التي أعمل بها.">The tools I work with.</h3>
+        </div>
+        <div class="card-grid">
+            <div class="card skill-card"><h4 data-en="Data analysis" data-ar="تحليل البيانات">Data analysis</h4><ul class="chips"><li>Exploratory data analysis (EDA)</li><li>Data cleaning</li><li>Descriptive statistics</li><li>Correlation analysis</li><li>Trend analysis</li></ul></div>
+            <div class="card skill-card"><h4 data-en="Python" data-ar="Python">Python</h4><ul class="chips"><li>pandas</li><li>NumPy</li><li>Data preprocessing</li><li>sqlite3</li></ul></div>
+            <div class="card skill-card"><h4 data-en="SQL (SQLite)" data-ar="SQL (SQLite)">SQL (SQLite)</h4><ul class="chips"><li>Aggregation (SUM, COUNT, AVG)</li><li>GROUP BY</li><li>Filtering</li><li>CASE WHEN</li><li>Date functions</li></ul></div>
+            <div class="card skill-card"><h4 data-en="Visualization and Excel" data-ar="التصور البصري وExcel">Visualization and Excel</h4><ul class="chips"><li>Matplotlib</li><li>Seaborn</li><li>Microsoft Excel</li><li>Pivot tables</li><li>Charts</li></ul></div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="section-head">
+            <span class="section-num">03</span>
+            <p class="section-label" data-en="PROJECTS" data-ar="المشاريع">PROJECTS</p>
+            <h3 class="section-title" data-en="Selected analysis projects." data-ar="مشاريع تحليل مختارة.">Selected analysis projects.</h3>
+            <p class="section-intro" data-en="Each project asks a clear question, cleans the data, and explains the findings and their limits." data-ar="كل مشروع يطرح سؤالاً واضحاً، وينظف البيانات، ويشرح النتائج وحدودها.">Each project asks a clear question, cleans the data, and explains the findings and their limits.</p>
+        </div>
+        <div class="card-grid projects-grid">
+            <article class="card project-card">
+                <div class="project-image">
+                    <span class="project-placeholder">Wholesale Revenue Analysis · Motorcycle Parts</span>
+                    <img src="assets/project-1.png" alt="Wholesale Revenue Analysis · Motorcycle Parts" onerror="this.remove()">
+                </div>
+                <div class="project-body">
+                    <h4 data-en="Wholesale Revenue Analysis · Motorcycle Parts" data-ar="تحليل إيرادات الجملة · قطع الدراجات النارية">Wholesale Revenue Analysis · Motorcycle Parts</h4>
+                    <p class="project-desc" data-en="Calculated net revenue after payment fees on 1,000 sales records (June–August 2021), filtering wholesale orders and grouping by product line, month and warehouse." data-ar="حسبت صافي الإيرادات بعد رسوم الدفع على 1,000 سجل مبيعات (يونيو–أغسطس 2021)، مع تصفية طلبات الجملة والتجميع حسب خط المنتج والشهر والمستودع.">Calculated net revenue after payment fees on 1,000 sales records (June–August 2021), filtering wholesale orders and grouping by product line, month and warehouse.</p>
+                    <ul class="chips"><li>SQL (SQLite)</li><li>Python</li><li>pandas</li><li>Matplotlib</li></ul>
+                    <a class="btn btn-outline" href="https://www.kaggle.com/code/dimanazli/analyzing-motorcycle-parts-sales" target="_blank" rel="noopener" data-en="View full project ↗" data-ar="عرض المشروع كاملاً ↗">View full project ↗</a>
+                </div>
+            </article>
+            <article class="card project-card">
+                <div class="project-image">
+                    <span class="project-placeholder">Students&#x27; Mental Health Analysis</span>
+                    <img src="assets/project-2.png" alt="Students&#x27; Mental Health Analysis" onerror="this.remove()">
+                </div>
+                <div class="project-body">
+                    <h4 data-en="Students&#x27; Mental Health Analysis" data-ar="تحليل الصحة النفسية للطلاب">Students&#x27; Mental Health Analysis</h4>
+                    <p class="project-desc" data-en="Analyzed cleaned survey data from 263 students (50 variables) on depression, social connectedness and acculturative stress, comparing international vs. domestic students and length-of-stay groups." data-ar="حللت بيانات استبيان منظّفة لـ 263 طالباً (50 متغيراً) عن الاكتئاب والترابط الاجتماعي والضغط الثقافي، مع مقارنة الطلاب الدوليين والمحليين ومجموعات مدة الإقامة.">Analyzed cleaned survey data from 263 students (50 variables) on depression, social connectedness and acculturative stress, comparing international vs. domestic students and length-of-stay groups.</p>
+                    <ul class="chips"><li>SQL (SQLite)</li><li>Python</li><li>pandas</li><li>Matplotlib</li><li>Seaborn</li></ul>
+                    <a class="btn btn-outline" href="https://www.kaggle.com/code/dimanazli/analyzing-students-mental-health" target="_blank" rel="noopener" data-en="View full project ↗" data-ar="عرض المشروع كاملاً ↗">View full project ↗</a>
+                </div>
+            </article>
+            <article class="card project-card">
+                <div class="project-image">
+                    <span class="project-placeholder">Netflix Content Analysis</span>
+                    <img src="assets/project-3.png" alt="Netflix Content Analysis" onerror="this.remove()">
+                </div>
+                <div class="project-body">
+                    <h4 data-en="Netflix Content Analysis" data-ar="تحليل محتوى نتفليكس">Netflix Content Analysis</h4>
+                    <p class="project-desc" data-en="Cleaned and explored 7,787 titles: content mix, countries, genres, ratings, durations and additions per year." data-ar="نظّفت واستكشفت 7,787 عنواناً: توزيع المحتوى والدول والأنواع والتصنيفات والمدد والإضافات كل سنة.">Cleaned and explored 7,787 titles: content mix, countries, genres, ratings, durations and additions per year.</p>
+                    <ul class="chips"><li>Python</li><li>pandas</li><li>Matplotlib</li></ul>
+                    <a class="btn btn-outline" href="https://www.kaggle.com/code/dimanazli/netflix-content-analysis" target="_blank" rel="noopener" data-en="View full project ↗" data-ar="عرض المشروع كاملاً ↗">View full project ↗</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="certifications" class="section">
+        <div class="section-head">
+            <span class="section-num">04</span>
+            <p class="section-label" data-en="COURSES AND CERTIFICATIONS" data-ar="الدورات والشهادات">COURSES AND CERTIFICATIONS</p>
+            <h3 class="section-title" data-en="Learning, on the record." data-ar="التعلم الموثّق.">Learning, on the record.</h3>
+        </div>
+        <div class="card-grid">
+            <div class="card cert-card"><h4 data-en="Associate Data Analyst in SQL" data-ar="محلل بيانات مساعد في SQL">Associate Data Analyst in SQL</h4><small data-en="Career track · DataCamp" data-ar="مسار مهني · DataCamp">Career track · DataCamp</small></div>
+            <div class="card cert-card"><h4 data-en="Data Analysis in Excel" data-ar="تحليل البيانات في Excel">Data Analysis in Excel</h4><small data-en="Course · DataCamp" data-ar="دورة · DataCamp">Course · DataCamp</small></div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="section-head">
+            <span class="section-num">05</span>
+            <p class="section-label" data-en="CONTACT" data-ar="تواصل معي">CONTACT</p>
+            
+        </div>
+        <div class="contact-card card">
+            <p data-en="Have an opportunity or a question? I would be glad to hear from you." data-ar="هل لديك فرصة أو سؤال؟ يسعدني أن أسمع منك.">Have an opportunity or a question? I would be glad to hear from you.</p>
+            <div class="hero-buttons">
+                <a class="btn btn-primary" href="mailto:Dimanazli99@gmail.com" data-en="Email me" data-ar="راسلني">Email me</a>
+                <a class="btn btn-outline icon-btn" href="https://www.linkedin.com/in/dima-al-nazli-8a5148391/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+                <a class="btn btn-outline icon-btn" href="https://github.com/Deemanazli99" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+                <a class="btn btn-outline icon-btn" href="https://www.kaggle.com/dimanazli" target="_blank" rel="noopener"><svg viewBox="0 0 320 512" fill="currentColor" aria-hidden="true"><path d="M304.2 501.5L158.4 320.3 298.2 185c2.6-2.7 1.7-10.5-5.3-10.5h-69.2c-3.5 0-7 1.8-10.5 5.3L80.9 313.5V7.5q0-7.5-7.5-7.5H21.5Q14 0 14 7.5v497q0 7.5 7.5 7.5h51.9q7.5 0 7.5-7.5v-109l30.8-29.3 110.5 140.6c3 3.5 6.5 5.3 10.5 5.3h66.9q5.3 0 6-3z"/></svg>Kaggle</a>
+            </div>
+            <small>Dimanazli99@gmail.com</small>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Dima Al-Nazli</p>
+    </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
-
-         
-                
-        
-            
-                
-
-              
-
-                  
-
-
- 
